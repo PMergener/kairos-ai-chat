@@ -1,8 +1,8 @@
 import { StrictMode, useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
+import { Chat } from './chat/Chat'
+import type { Language } from './chat/ChatPopup'
 import './site.css'
-
-type Language = 'en' | 'pt'
 
 function Site() {
   const [language, setLanguage] = useState<Language>('en')
@@ -14,6 +14,7 @@ function Site() {
     <>
       <header>
         <strong>kairos.</strong>
+        <Chat language={language} />
         <button type="button" lang={pt ? 'en' : 'pt-BR'} onClick={() => setLanguage(pt ? 'en' : 'pt')}>
           {pt ? 'English' : 'Português'}
         </button>

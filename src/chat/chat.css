@@ -1,0 +1,16 @@
+/* The chat in the site's own colors. Each token follows the theme set in src/site.css. */
+:root {
+  --aic-ink: var(--ink);
+  --aic-muted: var(--muted);
+  --aic-surface: var(--surface);
+  --aic-ground: var(--ground);
+  --aic-border: var(--line);
+  --aic-field-edge: var(--edge);
+  --aic-accent: var(--accent);
+  --aic-accent-ink: #ffffff;
+  --aic-focus: var(--accent-text);
+  --aic-cyan: var(--accent-text);
+  --aic-cyan-soft: var(--accent-soft);
+  --aic-cyan-faint: var(--accent-soft);
+  --aic-halo: var(--accent-soft);
+}
